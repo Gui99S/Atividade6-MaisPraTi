@@ -1,52 +1,31 @@
-Atividade 6 -  Estilização em React “Mini Loja”
-100 pontos
-Data de entrega: 16 de set., 23:59
-Tarefa: Implemente a mesma tela em 4 versões ou telas diferentes para cada uma das versões:
-1 - CSS Global 
-2 - CSS Modules 
-3 - Tailwind CSS 
-4 - styled-components.
+# Mini Loja React – Estilização Comparativa
 
-Exemplo de Tela a construir:
+Este projeto demonstra a mesma tela de uma mini loja implementada em 4 técnicas de estilização diferentes no React:
 
-- Navbar (fixa): logo, toggle de tema (claro/escuro com persistência) e badge do carrinho.
+- **CSS Global**
+- **CSS Modules**
+- **Tailwind CSS**
+- **Styled-components**
 
-- Grid de produtos (cards) responsivo: ≤480px: 1 col · 481–768px: 2 cols · 769–1024px: 3 cols · ≥1025px: 4 cols.
+## Funcionalidades
 
-- Card de produto: imagem 1:1 com espaço reservado, título 2 linhas com ellipsis, preço, rating (★), tag (“Novo”/“Promo”), botão “Adicionar” com variantes solid/outline/ghost.
+- Navbar fixa com logo, alternância de tema (claro/escuro com persistência) e badge do carrinho.
+- Grid de produtos responsivo com 6 cards, adaptando colunas conforme o tamanho da tela.
+- Card de produto com imagem, título com ellipsis, preço, rating (★), tag (“Novo”/“Promo”) e botão “Adicionar”.
+- Animação de carregamento durante a troca de versões/páginas, proporcionando uma melhor experiência de usuário e uma transição mais suave.
+- Dark mode aplicado a cores, sombras e bordas.
+- Animações de transição (transform/opacity) entre estados.
+- Imagens com lazy loading.
 
-Estados/Interações obrigatórios:
+## Estrutura
 
-- Hover (elevação/sombra), focus visível, disabled, loading com skeleton (simule atraso).
+- Quatro pastas principais:
+  - `01-css-global/`
+  - `02-css-modules/`
+  - `03-tailwind/`
+  - `04-styled-components/`
 
-- Dark mode aplicado a cores/sombras/bordas.
 
-Acessibilidade:
+## Observações
 
-- Navegação por teclado, `aria-*` onde fizer sentido, contraste ≥ 4.5:1.
-
-Animações:
-
-- Transições de 150–250ms (usar transform/opacity).
-
-Dados:
-
-- Exibir 6 produtos (id, título, preço, rating, tag, imagem placeholder). Imagens com lazy loading.
-
-Entregáveis:
-
-- Quatro pastas: `01-css-global/`, `02-css-modules/`, `03-tailwind/`, `04-styled-components/`.
-- Cada pasta com os componentes (`Navbar`, `ProductCard`, `Button`, `Skeleton`) e um README curto.
-
-Restrições:
-
-- Em cada versão, use apenas a técnica indicada (global, modules, utilitários, CSS-in-JS com `ThemeProvider` e props).
-
-Critérios de aceite:
-
-- Breakpoints exatamente como descritos.
-- Dark mode com persistência.
-- Focus ring visível.
-- Skeleton sem layout shift.
-- Variantes do botão consistentes nos dois temas.
-- Organização clara de pastas e uso de tokens (cores, espaçamentos, raio, sombras).
+- Cada versão utiliza apenas a técnica de estilização indicada.

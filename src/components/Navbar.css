@@ -130,7 +130,7 @@ button:focus {
     width: 100vw;
     min-height: 64px;
     height: 64px;
-    position: static;
+    position: fixed;
     padding: 0 1rem;
     box-sizing: border-box;
     display: flex;

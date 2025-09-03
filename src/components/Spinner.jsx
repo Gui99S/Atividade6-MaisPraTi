@@ -34,7 +34,7 @@ const Spinner = () => {
           />
         </svg>
         <div style={{ marginTop: 16, fontSize: 16, color: theme.text }}>
-          Loading...
+          Carregando...
         </div>
       </div>
       <style>
